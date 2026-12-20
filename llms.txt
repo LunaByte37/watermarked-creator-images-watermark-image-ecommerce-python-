@@ -1,0 +1,19 @@
+# watermarked-creator-images-watermark-image-ecommerce-python-
+
+> Publish creator images with an Infrai watermark and signed storage URL.
+
+## What this repository proves
+
+User outcome: A typed Python publication path that makes the watermark decision explicit.
+Use case: creator image publishing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `image/watermark`
+
+Infrai capabilities used: storage.bucket.create, image.upload, image.watermark, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_watermark_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
